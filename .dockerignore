@@ -1,0 +1,14 @@
+__pycache__
+*.pyc
+.git
+.env
+venv
+.venv
+.github
+.idea
+.gitignore
+*.md
+Dockerfile
+docker-compose.yaml
+.release-please-manifest.json
+release-please-config.json
